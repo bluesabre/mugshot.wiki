@@ -39,7 +39,7 @@ _Adapted from [Stack Overflow](https://stackoverflow.com/a/11481887)_
 
 ## Translations
 
-Mugshot translations are managed on Transifex. To contribute, you can submit your translations to Transifex (preferred) or by submitting a pull request on GitHub.
+Mugshot translations are managed on [Transifex](https://www.transifex.com/bluesabreorg/mugshot). To contribute, you can submit your translations to Transifex (preferred) or by submitting a pull request on GitHub.
 
 _Adapted from [GeoNode's Documentation (CC-SA)](http://docs.geonode.org/en/master/organizational/contribute/contribute_to_translation.html)_
 
