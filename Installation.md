@@ -32,6 +32,16 @@ Mugshot is available in the repositories. However, this may not be the latest su
 
 ## From Source
 
+### Build Requirements
+ - gir1.2-gtk-3.0
+ - python3
+ - python3-dbus
+ - python3-distutils
+ - [python3-distutils-extra](https://launchpad.net/python-distutils-extra)
+ - python3-gi
+ - python3-pexpect
+
+### Build & Install
     sudo python3 setup.py install
     sudo glib-compile-schemas /usr/share/glib-2.0/schemas
 
