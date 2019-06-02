@@ -13,8 +13,3 @@ Installing Mugshot.
 
 [Usage](https://github.com/bluesabre/mugshot/wiki/Using-Mugshot)\
 Using Mugshot.
-
-# Reporting Bugs
-
-Bugs
-Where and how to report bugs.
