@@ -14,6 +14,5 @@ Installing Mugshot.
 [Usage](https://github.com/bluesabre/mugshot/wiki/Using-Mugshot)\
 Using Mugshot.
 
-# Translations
-Mugshot is translated on [Transifex](https://www.transifex.com/bluesabreorg/mugshot)\
-We welcome all languages. :-)
+# Contributing
+Visit the [Contributing](https://github.com/bluesabre/mugshot/wiki/Contributing) page to learn how to contribute code, bug reporting and triage, documentation, and translations to Mugshot.
