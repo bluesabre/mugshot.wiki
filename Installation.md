@@ -29,3 +29,11 @@ Mugshot is available in the repositories. However, this may not be the latest su
     sudo add-apt-repository ppa:mugshot-dev/daily
     sudo apt-get update
     sudo apt-get install mugshot
+
+## From Source
+
+    sudo python3 setup.py install
+    sudo glib-compile-schemas /usr/share/glib-2.0/schemas
+
+## Other Supported Methods
+Please submit a bug report or pull request to include additional methods of installation!
