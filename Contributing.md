@@ -47,5 +47,31 @@ _Adapted from [GeoNode's Documentation (CC-SA)](http://docs.geonode.org/en/maste
 
 The first workflow for contributing to Mugshot's translations is by using Transifex. The following steps will demonstrate how to update the translations directly on the Transifex website.
 
-1. Create your account.\
-   Go to https://www.transifex.com and, click _Try it for free_ and enter the needed information to create your free account.
+1. Create your account.
+   - Go to https://www.transifex.com and click _Try it for free_ and enter the needed information to create your free account.
+1. Join the Mugshot project.
+   - After activating the link you’ve got in your email, you will be asked whether you want to start a new project or to join an existing project.
+   - Click _join an existing project_ and type _mugshot_ into the search bar. Select the Mugshot project from the Bluesabre.org organization. You will be directed to the Mugshot project site on Transifex. 
+   - To join the team, click on the _Join team_ button, then click on the language you want to add a translation in.
+1. Wait for permission to update translations from the translation leader. You will receive an email or automatically have the ability to submit translations.
+1. Start a translation.
+   - Click on the _Translate_ button, then select the language where you want to add a translation.
+   - Click _untranslated_ and add your translations.
+   - When finished, be sure to click the green _save_ button at the top right of the screen!
+1. See your translations in the next release of Mugshot!
+
+### Editing Translations Using GitHub
+
+The second workflow for contributing to Mugshot's translations is by translating the files on your local machine and send the translation to the Mugshot official repository in GitHub with pull requests.
+
+Using this option it is assumed that you have a local Mugshot GitHub repository forked.
+
+1. Update (or create from menulibre.pot) your language template in the po/ directory.
+
+2. After you've made your changes, push them to your remote repository using:
+
+   `$ git commit`
+
+   `$ git push`
+
+3. Now make a pull request and I will push your changes to Transifex to be included in the official repository.
