@@ -2,7 +2,7 @@ There are many ways to install Mugshot. If you’re running Ubuntu, you can easi
 
 Following the installation, you will find Mugshot listed in your distribution’s **Settings Manager** → **About Me**.
 
-![Mugshot's "About Me" launcher in the menu](https://screenshots.bluesabre.org/mugshot/mugshot-menu.png)
+![Mugshot's "About Me" launcher in the menu](https://screenshots.bluesabre.org/mugshot/docs/mugshot-menu.png)
 
 # Installation Instructions
 
