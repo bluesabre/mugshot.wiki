@@ -11,6 +11,8 @@ Parameters for using Mugshot through a terminal.
 [Installation](https://github.com/bluesabre/mugshot/wiki/Installation)\
 Installing Mugshot.
 
+[Usage](https://github.com/bluesabre/mugshot/wiki/Using-Mugshot)\
+Using Mugshot.
 
 # Reporting Bugs
 
