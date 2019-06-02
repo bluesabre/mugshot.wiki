@@ -1,0 +1,31 @@
+There are many ways to install Mugshot. If you’re running Ubuntu, you can easily install either the daily or stable (recommended) PPA (instructions below). Otherwise, you can download the source package from the [Mugshot releases page](https://github.com/bluesabre/mugshot/releases).
+
+Following the installation, you will find Mugshot listed in your distribution’s **Settings Manager** → **About Me**.
+
+![Mugshot's "About Me" launcher in the menu](https://screenshots.bluesabre.org/mugshot/mugshot-menu.png)
+
+# Installation Instructions
+
+The following instructions are for installing using the Terminal. If you have a graphical software store such as _GNOME Software_, check there first!
+
+## Debian, Ubuntu, and Derivatives
+
+### Installing from the Repositories
+Mugshot is available in the repositories. However, this may not be the latest supported release.
+
+    sudo apt update
+    sudo apt install mugshot
+
+### Installing from PPA
+
+#### Stable PPA (Recommended)
+
+    sudo add-apt-repository ppa:mugshot-dev/stable
+    sudo apt-get update
+    sudo apt-get install mugshot
+
+#### Daily PPA
+
+    sudo add-apt-repository ppa:mugshot-dev/daily
+    sudo apt-get update
+    sudo apt-get install mugshot
