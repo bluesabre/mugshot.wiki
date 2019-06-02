@@ -8,6 +8,9 @@ Currently, LibreOffice and Pidgin are the only supported external applications. 
 [Command-line Options](https://github.com/bluesabre/mugshot/wiki/Command-Line-Options)\
 Parameters for using Mugshot through a terminal.
 
+[Installation](https://github.com/bluesabre/mugshot/wiki/Installation)\
+Installing Mugshot.
+
 
 # Reporting Bugs
 
