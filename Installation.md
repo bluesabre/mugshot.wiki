@@ -30,6 +30,17 @@ Mugshot is available in the repositories. However, this may not be the latest su
     sudo apt-get update
     sudo apt-get install mugshot
 
+## Gentoo
+
+    emerge --sync
+    emerge x11-misc/mugshot
+
+There are a few use flags as well, that can be added to /etc/portage/package.use to enable various features:
+
+    libreoffice - LibreOffice integration
+    webcam - Enables webcam capture support
+    gnome - GNOME Integration
+
 ## From Source
 
 ### Build Requirements
